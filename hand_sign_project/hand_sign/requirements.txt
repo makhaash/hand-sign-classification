@@ -1,0 +1,6 @@
+mediapipe
+streamlit
+scikit-learn
+joblib
+numpy
+pillow
